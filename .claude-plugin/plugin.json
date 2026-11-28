@@ -1,0 +1,24 @@
+{
+  "name": "ergonet",
+  "displayName": "Ergonet",
+  "version": "1.0.2",
+  "description": "Publish websites to your Ergonet hosting from your assistant.",
+  "author": {
+    "name": "Ergonet",
+    "url": "https://www.ergonet.it"
+  },
+  "homepage": "https://www.ergonet.it",
+  "repository": "https://github.com/ergonetit/ergonet-claude-plugin",
+  "license": "MIT",
+  "keywords": [
+    "ergonet",
+    "hosting",
+    "deploy",
+    "website"
+  ],
+  "icon": "./logo.png",
+  "documentationUrl": "https://www.ergonet.it",
+  "supportUrl": "https://www.ergonet.it/contatti",
+  "privacyPolicyUrl": "https://contratti.ergonet.it/informativa_privacy.pdf",
+  "termsOfServiceUrl": "https://contratti.ergonet.it/condizioni-servizio.pdf"
+}

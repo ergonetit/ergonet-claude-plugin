@@ -1,0 +1,21 @@
+{
+  "name": "ergonet",
+  "owner": {
+    "name": "Ergonet",
+    "url": "https://www.ergonet.it"
+  },
+  "metadata": {
+    "description": "Ergonet plugins for Claude."
+  },
+  "plugins": [
+    {
+      "name": "ergonet",
+      "source": "./",
+      "description": "Publish websites to your Ergonet hosting from your assistant.",
+      "version": "1.0.2",
+      "category": "deployment",
+      "homepage": "https://www.ergonet.it",
+      "repository": "https://github.com/ergonetit/ergonet-claude-plugin"
+    }
+  ]
+}
