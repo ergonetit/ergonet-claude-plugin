@@ -2,7 +2,7 @@
   "name": "ergonet",
   "displayName": "Ergonet",
   "version": "1.0.2",
-  "description": "Publish websites to your Ergonet hosting from your assistant.",
+  "description": "Publish websites and manage your Ergonet services from your assistant.",
   "author": {
     "name": "Ergonet",
     "url": "https://www.ergonet.it"
@@ -14,7 +14,11 @@
     "ergonet",
     "hosting",
     "deploy",
-    "website"
+    "website",
+    "files",
+    "mail",
+    "support",
+    "renewal"
   ],
   "icon": "./logo.png",
   "documentationUrl": "https://www.ergonet.it",

@@ -11,7 +11,7 @@
     {
       "name": "ergonet",
       "source": "./",
-      "description": "Publish websites to your Ergonet hosting from your assistant.",
+      "description": "Publish websites and manage your Ergonet services from your assistant.",
       "version": "1.0.2",
       "category": "deployment",
       "homepage": "https://www.ergonet.it",
