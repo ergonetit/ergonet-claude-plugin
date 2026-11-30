@@ -12,7 +12,7 @@
       "name": "ergonet",
       "source": "./",
       "description": "Publish websites and manage your Ergonet services from your assistant.",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "category": "deployment",
       "homepage": "https://www.ergonet.it",
       "repository": "https://github.com/ergonetit/ergonet-claude-plugin"

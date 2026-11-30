@@ -1,6 +1,6 @@
 ---
 name: manage-services
-description: Manage the user's Ergonet services beyond publishing: mailboxes and aliases, support tickets, renewals and orders, files of a hosted website. Use when the user asks to create or change a mailbox, open or answer a ticket with Ergonet support, check what expires or renew a service, or read, upload, move, archive or delete files on one of their Ergonet websites.
+description: Manage the user's Ergonet services beyond publishing: mailboxes and aliases, support tickets, renewals and orders, files of a hosted website. Use when the user asks to create or change a mailbox, open or answer a ticket with Ergonet support, check what expires or renew a service, or read, analyse, upload, move, archive or delete files (including logs) on one of their Ergonet websites.
 ---
 
 # Manage Ergonet services
@@ -17,7 +17,13 @@ Use the tools of the `ergonet` MCP server. To publish a whole site, use the `pub
 - **Direct (preferred):** if you can send HTTP requests yourself (for example from a terminal), call `permesso_api`. It returns a temporary permission and how to use it; then make the requests listed by `elenco_operazioni`. Treat the permission as a secret and ask for a new one when it expires.
 - **Through the MCP server (fallback):** if your environment cannot reach the Ergonet API, call `leggi` for read operations, `esegui` for write operations and `esegui_distruttiva` for destructive ones, passing the operation id and its parameters.
 
-For the files of a website the fallback tools are `elenco_file`, `leggi_file`, `info_file`, `carica_file`, `crea_cartella`, `rinomina_file`, `sposta_file`, `copia_file`, `cambia_permessi`, `crea_archivio`, `elenco_archivio`, `estrai_archivio`, `elimina_file`. They see the whole space of the site (the root `/` is the account folder, the public folder is `/httpdocs`) and work on one file at a time, with size limits: for large files or many files use the direct route.
+## Files of a website
+
+The space of a site starts at the account folder `/`: the public site is `/httpdocs`, the web server logs are in `/logs`, `/private` is not published.
+
+- **Read or analyse files (logs, configuration):** on the direct route call `permesso_lettura_file`. It returns a temporary permission and the requests to list folders and download files of any size; then read, search or filter the downloaded copies locally. You do not need an upload permission to read.
+- **Upload or publish:** `permesso_pubblicazione` (see the `publish-site` skill).
+- **Fallback tools** through the MCP server: `elenco_file`, `leggi_file`, `info_file`, `carica_file`, `crea_cartella`, `rinomina_file`, `sposta_file`, `copia_file`, `cambia_permessi`, `crea_archivio`, `elenco_archivio`, `estrai_archivio`, `elimina_file`. They work on one file at a time, with size limits: `leggi_file` reads files up to 20 MB and returns at most 512 KB per call, so for a large text file ask for a range of lines (`da_riga`, `a_riga`) or the last lines (`ultime_righe`). There is no search inside files: download them with the direct route when you can.
 
 ## Rules
 
