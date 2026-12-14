@@ -1,7 +1,7 @@
 {
   "name": "ergonet",
   "displayName": "Ergonet",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "description": "Publish websites and manage your Ergonet services from your assistant.",
   "author": {
     "name": "Ergonet",
@@ -20,7 +20,7 @@
     "support",
     "renewal"
   ],
-  "icon": "./logo.png",
+  "icon": ".claude-plugin/icon.png",
   "documentationUrl": "https://www.ergonet.it",
   "supportUrl": "https://www.ergonet.it/contatti",
   "privacyPolicyUrl": "https://contratti.ergonet.it/informativa_privacy.pdf",
